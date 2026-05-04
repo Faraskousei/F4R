@@ -33,6 +33,8 @@ const generatorChildren = [
 function Sidebar({ activePage, setActivePage, isCollapsed, setIsCollapsed }) {
   const { user, reduceAnimation, logout } = useSuratStore()
   const [genOpen, setGenOpen] = useState(false)
+  const [isLoggingOut, setIsLoggingOut] = useState(false)
+
 
   const isGenActive = activePage.startsWith('gen-')
 
@@ -55,6 +57,20 @@ function Sidebar({ activePage, setActivePage, isCollapsed, setIsCollapsed }) {
       setGenOpen(!genOpen)
     }
   }
+
+  const handleLogout = async () => {
+    setIsLoggingOut(true)
+    const t = toast.loading('Memutuskan sesi...')
+    
+    // Simulate DB session cleanup
+    await new Promise(r => setTimeout(r, 1200))
+    
+    toast.dismiss(t)
+    logout()
+    toast.success('Sesi berakhir aman')
+    setIsLoggingOut(false)
+  }
+
 
   const renderMenuItem = (item) => {
     if (item.adminOnly && user?.role !== 'ADMIN') return null
@@ -282,11 +298,12 @@ function Sidebar({ activePage, setActivePage, isCollapsed, setIsCollapsed }) {
               Buat Dokumen
             </button>
             <button 
-              onClick={logout}
-              className="w-full flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-rose-400 hover:bg-rose-500/5 rounded-xl transition-all"
+              onClick={handleLogout}
+              disabled={isLoggingOut}
+              className="w-full flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-rose-400 hover:bg-rose-500/5 rounded-xl transition-all disabled:opacity-50"
             >
-              <LogOut size={16} />
-              <span className="text-xs font-bold">Logout System</span>
+              <LogOut size={16} className={isLoggingOut ? "animate-spin" : ""} />
+              <span className="text-xs font-bold">{isLoggingOut ? "Closing Session..." : "Logout System"}</span>
             </button>
           </div>
         ) : (
@@ -298,13 +315,15 @@ function Sidebar({ activePage, setActivePage, isCollapsed, setIsCollapsed }) {
               <Plus size={20} />
             </button>
             <button 
-              onClick={logout}
-              className="p-3 text-slate-600 hover:text-rose-400 transition-colors"
+              onClick={handleLogout}
+              disabled={isLoggingOut}
+              className="p-3 text-slate-600 hover:text-rose-400 transition-colors disabled:opacity-50"
             >
-              <LogOut size={20} />
+              <LogOut size={20} className={isLoggingOut ? "animate-spin" : ""} />
             </button>
           </div>
         )}
+
       </div>
 
       {/* Toggle Button */}

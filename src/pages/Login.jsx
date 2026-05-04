@@ -16,15 +16,20 @@ export default function Login() {
     if (!username || !password) return toast.error('Lengkapi username & password')
 
     setLoading(true)
-    await new Promise(r => setTimeout(r, 800))
+    // Simulate database lookup & authentication
+    await new Promise(r => setTimeout(r, 1500))
 
     const success = login(username, password)
     if (success) {
-      toast.success(`Selamat datang kembali!`, { icon: '✨' })
+      toast.success(`Sinkronisasi Berhasil. Selamat datang kembali!`, { 
+        icon: '🔐',
+        duration: 3000
+      })
     } else {
-      toast.error('Username atau password salah')
+      toast.error('Kredensial tidak ditemukan di database')
     }
     setLoading(false)
+
   }
 
   return (

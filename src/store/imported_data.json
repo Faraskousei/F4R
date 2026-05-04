@@ -1,0 +1,3333 @@
+[
+  {
+    "id": "imported-SARPRAS-215",
+    "tanggal": "2026-01-12",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. CIBUNGBULANG",
+    "lokasi": "Kecamatan Cibungbulang",
+    "petugas": [
+      "HERI H",
+      "ALVI",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/215 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-216",
+    "tanggal": "2026-01-12",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. CILEUNGSI",
+    "lokasi": "Kecamatan Cileungsi",
+    "petugas": [
+      "JULAIHA D",
+      "OEMMY R",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/216 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-217",
+    "tanggal": "2026-01-12",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. SUKAJAYA",
+    "lokasi": "Kecamatan Sukajaya",
+    "petugas": [
+      "OEMMY R",
+      "RAKA A P P",
+      "M FARAS A"
+    ],
+    "nomorSurat": "500.9.1/217 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-218",
+    "tanggal": "2026-01-12",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. KLAPANUNGGAL",
+    "lokasi": "Kecamatan Klapanunggal",
+    "petugas": [
+      "HERI H",
+      "ALVI",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/218 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-253",
+    "tanggal": "2026-01-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. PAMIJAHAN",
+    "lokasi": "Kecamatan Pamijahan",
+    "petugas": [
+      "HERI H",
+      "OEMMY R",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/253 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-254",
+    "tanggal": "2026-01-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. TENJO",
+    "lokasi": "Kecamatan Tenjo",
+    "petugas": [
+      "SAMUEL",
+      "ALVI NF",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/254 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-280",
+    "tanggal": "2026-01-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. RANCABUNGUR",
+    "lokasi": "Kecamatan Rancabungur",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/280 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-281",
+    "tanggal": "2026-01-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. TENJOLAYA",
+    "lokasi": "Kecamatan Tenjolaya",
+    "petugas": [
+      "JULAIHA D",
+      "ALVI NF",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/281 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-282",
+    "tanggal": "2026-01-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. TAMANSARI",
+    "lokasi": "Kecamatan Tamansari",
+    "petugas": [
+      "JULAIHA D",
+      "ERNY I",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/282 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-283",
+    "tanggal": "2026-01-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. SUKARAJA",
+    "lokasi": "Kecamatan Sukaraja",
+    "petugas": [
+      "HERI H",
+      "OEMMY R",
+      "ALVI NF"
+    ],
+    "nomorSurat": "500.9.1/283 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-345",
+    "tanggal": "2026-01-19",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. CIOMAS",
+    "lokasi": "Kecamatan Ciomas",
+    "petugas": [
+      "JULAIHA D",
+      "OEMMY R",
+      "FARAS A"
+    ],
+    "nomorSurat": "500.9.1/345 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-346",
+    "tanggal": "2026-01-19",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. BABAKAN MADANG",
+    "lokasi": "Kecamatan Babakan",
+    "petugas": [
+      "HERI H",
+      "ALVI NF",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/346 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-390",
+    "tanggal": "2026-01-20",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. CIAMPEA",
+    "lokasi": "Kecamatan Ciampea",
+    "petugas": [
+      "JULAIHA D",
+      "OEMMY R",
+      "RICKY SAMUEL"
+    ],
+    "nomorSurat": "500.9.1/390 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-391",
+    "tanggal": "2026-01-20",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. CIAWI",
+    "lokasi": "Kecamatan Ciawi",
+    "petugas": [
+      "HERI H",
+      "ALVI NF",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/391 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-413",
+    "tanggal": "2026-01-21",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT PELAKSANAAN KEGIATAN SOSIALISASI PENERPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEMENPERIN DKI JAKARTA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "HERI H",
+      "ALVI NF",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/413 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-460",
+    "tanggal": "2026-01-22",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. PARUNG",
+    "lokasi": "Kecamatan Parung",
+    "petugas": [
+      "OEMMY R",
+      "RICKY SAMUEL",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/460 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-461",
+    "tanggal": "2026-01-22",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. SUKAMAKMUR",
+    "lokasi": "Kecamatan Sukamakmur",
+    "petugas": [
+      "HERI H",
+      "ALVI NF",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/461 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-492",
+    "tanggal": "2026-01-23",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. CARINGIN",
+    "lokasi": "Kecamatan Caringin",
+    "petugas": [
+      "JULAIHA D",
+      "ALVI NF",
+      "RICKY SAMUEL"
+    ],
+    "nomorSurat": "500.9.1/492 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-493",
+    "tanggal": "2026-01-23",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. CIGUDEG",
+    "lokasi": "Kecamatan Cigudeg",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/493 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-519",
+    "tanggal": "2026-01-26",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. BOJONGGEDE",
+    "lokasi": "Kecamatan Bojonggede",
+    "petugas": [
+      "HERI H",
+      "ALVI NF",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/519 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-520",
+    "tanggal": "2026-01-26",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK REGISTRASI SIINAS KE KEC. DRAMAGA",
+    "lokasi": "Kecamatan Dramaga",
+    "petugas": [
+      "ERNY I",
+      "RAKA AULIA PP",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/520 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-765",
+    "tanggal": "2026-02-04",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOODINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. PAMIJAHAN",
+    "lokasi": "Kecamatan Pamijahan",
+    "petugas": [
+      "HERI H",
+      "ALVI NF",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/765 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-766",
+    "tanggal": "2026-02-04",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOODINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. TENJO",
+    "lokasi": "Kecamatan Tenjo",
+    "petugas": [
+      "ERNY I",
+      "RICKY SAM",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/766 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-767",
+    "tanggal": "2026-02-04",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOODINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. RANCABUNGUR",
+    "lokasi": "Kecamatan Rancabungur",
+    "petugas": [
+      "ALVI NF",
+      "FARAS",
+      "RAKA"
+    ],
+    "nomorSurat": "500.9.1/767 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-768",
+    "tanggal": "2026-02-04",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOODINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. TENJOLAYA",
+    "lokasi": "Kecamatan Tenjolaya",
+    "petugas": [
+      "OEMMY R",
+      "RICKY SAMUEL",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/768 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-26",
+    "tanggal": "2026-02-05",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. TAMANSARI",
+    "lokasi": "Kecamatan Tamansari",
+    "petugas": [
+      "HERI H",
+      "ALVI",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/26 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-27",
+    "tanggal": "2026-02-05",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. SUKARAJA",
+    "lokasi": "Kecamatan Sukaraja",
+    "petugas": [
+      "OEMMY R",
+      "RICKY SAMUEL",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/27 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-870",
+    "tanggal": "2026-02-09",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIOMAS",
+    "lokasi": "Kecamatan Ciomas",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/870 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-871",
+    "tanggal": "2026-02-09",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. BABAKAN MADANG",
+    "lokasi": "Kecamatan Babakan",
+    "petugas": [
+      "OEMMY R",
+      "RICKY SAMUEL",
+      "ALVI NF"
+    ],
+    "nomorSurat": "500.9.1/871 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-885",
+    "tanggal": "2026-02-09",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIAMPEA",
+    "lokasi": "Kecamatan Ciampea",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/885 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-886",
+    "tanggal": "2026-02-09",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIAWI",
+    "lokasi": "Kecamatan Ciawi",
+    "petugas": [
+      "OEMMY R",
+      "RICKY SAM",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/886 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-908",
+    "tanggal": "2026-02-10",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CARINGIN",
+    "lokasi": "Kecamatan Caringin",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/908 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-909",
+    "tanggal": "2026-02-10",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIGUDEG",
+    "lokasi": "Kecamatan Cigudeg",
+    "petugas": [
+      "JULAIHA D",
+      "OEMMY R",
+      "RICKY SAMUEL"
+    ],
+    "nomorSurat": "500.9.1/909 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-935",
+    "tanggal": "2026-02-11",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CISEENG",
+    "lokasi": "Kecamatan Ciseeng",
+    "petugas": [
+      "ERNY I",
+      "ALVI NF",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/935 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-936",
+    "tanggal": "2026-02-11",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. SUKAMAKMUR",
+    "lokasi": "Kecamatan Sukamakmur",
+    "petugas": [
+      "JULAIHA D",
+      "OEMMY R",
+      "FARAS A"
+    ],
+    "nomorSurat": "500.9.1/936 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-977",
+    "tanggal": "2026-02-12",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. JASINGA",
+    "lokasi": "Kecamatan Jasinga",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/977 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-978",
+    "tanggal": "2026-02-12",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIJERUK",
+    "lokasi": "Kecamatan Cijeruk",
+    "petugas": [
+      "ERNY I",
+      "OEMMY R",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/978 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1244",
+    "tanggal": "2026-02-25",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. BOJONGGEDE",
+    "lokasi": "Kecamatan Bojonggede",
+    "petugas": [
+      "HERI H",
+      "ALVI",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/1244 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1245",
+    "tanggal": "2026-02-25",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. RUMPIN",
+    "lokasi": "Kecamatan Rumpin",
+    "petugas": [
+      "JULAIHA D",
+      "OEMMY R",
+      "FARAS A"
+    ],
+    "nomorSurat": "500.9.1/1245 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1269",
+    "tanggal": "2026-02-26",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CILEUNGSI",
+    "lokasi": "Kecamatan Cileungsi",
+    "petugas": [
+      "HERI H",
+      "ALVI",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/1269 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1270",
+    "tanggal": "2026-02-26",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CISARUA",
+    "lokasi": "Kecamatan Cisarua",
+    "petugas": [
+      "JULAIHA D",
+      "OEMMY R",
+      "RICKY SAMUEL"
+    ],
+    "nomorSurat": "500.9.1/1270 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1336",
+    "tanggal": "2026-03-02",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. MEGAMENDUNG",
+    "lokasi": "Kecamatan Megamendung",
+    "petugas": [
+      "HERI H",
+      "ALVI NF",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/1336 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1337",
+    "tanggal": "2026-03-02",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CITEUREUP",
+    "lokasi": "Kecamatan Citeureup",
+    "petugas": [
+      "OEMMY R",
+      "RICKY SAMUEL",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/1337 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1338",
+    "tanggal": "2026-03-02",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. GUNUNG SINDUR",
+    "lokasi": "Kecamatan Gunung",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/1338 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1339",
+    "tanggal": "2026-03-02",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. DRAMAGA",
+    "lokasi": "Kecamatan Dramaga",
+    "petugas": [
+      "OEMMY R",
+      "RICKY SAMUEL",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/1339 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1375",
+    "tanggal": "2026-03-03",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. JONGGOL",
+    "lokasi": "Kecamatan Jonggol",
+    "petugas": [
+      "HERI H",
+      "ALVI NF",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/1375 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1376",
+    "tanggal": "2026-03-03",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. LEUWISADENG",
+    "lokasi": "Kecamatan Leuwisadeng",
+    "petugas": [
+      "ERNY I",
+      "RICKY SAMUEL",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/1376 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1409",
+    "tanggal": "2026-03-04",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI KE BADAN STANDARISASI NASIONAL (BSN) JAKARTA TERKAIT FASILITASI SNI BINA UMK",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "HERI H",
+      "OEMMY",
+      "ALVI",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/1409 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1445",
+    "tanggal": "2026-03-05",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. KLAPANUNGGAL",
+    "lokasi": "Kecamatan Klapanunggal",
+    "petugas": [
+      "HERI H",
+      "OEMMY R",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/1445 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1446",
+    "tanggal": "2026-03-05",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. LEUWILIANG",
+    "lokasi": "Kecamatan Leuwiliang",
+    "petugas": [
+      "ERNY I",
+      "FARAS",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/1446 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1659",
+    "tanggal": "2026-03-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIGOMBONG",
+    "lokasi": "Kecamatan Cigombong",
+    "petugas": [
+      "HERI H",
+      "RICKY SAMUEL",
+      "ALVI",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/1659 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1660",
+    "tanggal": "2026-03-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. DRAMAGA",
+    "lokasi": "Kecamatan Dramaga",
+    "petugas": [
+      "ERNY I",
+      "OEMMY R",
+      "RAKA AULIA PP",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/1660 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1687",
+    "tanggal": "2026-03-16",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. GUNUNG SINDUR",
+    "lokasi": "Kecamatan Gunung",
+    "petugas": [
+      "HERI H",
+      "RICKY SAMUEL",
+      "ALVI",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/1687 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1688",
+    "tanggal": "2026-03-16",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CISARUA",
+    "lokasi": "Kecamatan Cisarua",
+    "petugas": [
+      "ERNY I",
+      "OEMMY R",
+      "RAKA AULIA PP",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/1688 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1933",
+    "tanggal": "2026-04-01",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CARINGIN",
+    "lokasi": "Kecamatan Caringin",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "RAKA AULIA PUTRA P"
+    ],
+    "nomorSurat": "500.9.1/1933 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1934",
+    "tanggal": "2026-04-01",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIBUNGBULANG",
+    "lokasi": "Kecamatan Cibungbulang",
+    "petugas": [
+      "OEMMY",
+      "SAMUEL",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/1934 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1935",
+    "tanggal": "2026-04-01",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CISEENG",
+    "lokasi": "Kecamatan Ciseeng",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/1935 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-1936",
+    "tanggal": "2026-04-01",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. SUKAMAKMUR",
+    "lokasi": "Kecamatan Sukamakmur",
+    "petugas": [
+      "OEMMY R",
+      "SAMUEL",
+      "RAKA AULIA PUTRA P"
+    ],
+    "nomorSurat": "500.9.1/1936 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2014",
+    "tanggal": "2026-04-06",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. BOJONGGEDE",
+    "lokasi": "Kecamatan Bojonggede",
+    "petugas": [
+      "HERI H",
+      "ALVI",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/2014 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2015",
+    "tanggal": "2026-04-06",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. RUMPIN",
+    "lokasi": "Kecamatan Rumpin",
+    "petugas": [
+      "OEMMY R",
+      "FARAS",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/2015 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2113",
+    "tanggal": "2026-04-09",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. MEGAMENDUNG",
+    "lokasi": "Kecamatan Megamendung",
+    "petugas": [
+      "HERI H",
+      "SAMUEL",
+      "ALVI NF"
+    ],
+    "nomorSurat": "500.9.1/2113 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2114",
+    "tanggal": "2026-04-09",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. SUKAJAYA",
+    "lokasi": "Kecamatan Sukajaya",
+    "petugas": [
+      "OEMMY R",
+      "MUFA",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/2114 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2164",
+    "tanggal": "2026-04-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. PAMIJAHAN",
+    "lokasi": "Kecamatan Pamijahan",
+    "petugas": [
+      "HERI H",
+      "OEMMY R",
+      "ALVI NF"
+    ],
+    "nomorSurat": "500.9.1/2164 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2165",
+    "tanggal": "2026-04-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. TENJO",
+    "lokasi": "Kecamatan Tenjo",
+    "petugas": [
+      "SAMUEL",
+      "MUFA",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/2165 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2166",
+    "tanggal": "2026-04-13",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. RANCABUNGUR",
+    "lokasi": "Kecamatan Rancabungur",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/2166 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2194",
+    "tanggal": "2026-04-14",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. TENJOLAYA",
+    "lokasi": "Kecamatan Tenjolaya",
+    "petugas": [
+      "OEMMY R",
+      "ALVI NF",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/2194 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2195",
+    "tanggal": "2026-04-14",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. TAMANSARI",
+    "lokasi": "Kecamatan Tamansari",
+    "petugas": [
+      "HERI H",
+      "OEMMY R",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/2195 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2196",
+    "tanggal": "2026-04-14",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CITEUREUP",
+    "lokasi": "Kecamatan Citeureup",
+    "petugas": [
+      "ERNY I",
+      "SAMUEL",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/2196 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2240",
+    "tanggal": "2026-04-15",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIOMAS",
+    "lokasi": "Kecamatan Ciomas",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/2240 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2241",
+    "tanggal": "2026-04-15",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. TAJURHALANG",
+    "lokasi": "Kecamatan Tajurhalang",
+    "petugas": [
+      "ERNY I",
+      "SAMUEL",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/2241 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2329",
+    "tanggal": "2026-04-20",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIAMPEA",
+    "lokasi": "Kecamatan Ciampea",
+    "petugas": [
+      "OEMMY R",
+      "ALVI NF",
+      "RAKA AULIA PUTRA P"
+    ],
+    "nomorSurat": "500.9.1/2329 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2330",
+    "tanggal": "2026-04-20",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIAWI",
+    "lokasi": "Kecamatan Ciawi",
+    "petugas": [
+      "ERNY I",
+      "SAMUEL",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/2330 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2371",
+    "tanggal": "2026-04-21",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. JASINGA",
+    "lokasi": "Kecamatan Jasinga",
+    "petugas": [
+      "HERI H",
+      "ALVI NF",
+      "RAKA AULIA PUTRA P"
+    ],
+    "nomorSurat": "500.9.1/2371 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2372",
+    "tanggal": "2026-04-21",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. KEMANG",
+    "lokasi": "Kecamatan Kemang",
+    "petugas": [
+      "ERNY I",
+      "MUFA",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/2372 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2433",
+    "tanggal": "2026-04-23",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. LEUWILIANG",
+    "lokasi": "Kecamatan Leuwiliang",
+    "petugas": [
+      "HERI H",
+      "OEMMY R",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/2433 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2434",
+    "tanggal": "2026-04-23",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. KLAPANUNGGAL",
+    "lokasi": "Kecamatan Klapanunggal",
+    "petugas": [
+      "ERNY I",
+      "ALVI NF",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/2434 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2483",
+    "tanggal": "2026-04-27",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. GUNUNG PUTRI",
+    "lokasi": "Kecamatan Gunung",
+    "petugas": [
+      "ERNY I",
+      "OEMMY R",
+      "RAKA AULIA PP"
+    ],
+    "nomorSurat": "500.9.1/2483 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2484",
+    "tanggal": "2026-04-27",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. DRAMAGA",
+    "lokasi": "Kecamatan Dramaga",
+    "petugas": [
+      "HERI H",
+      "ALVI NF",
+      "MUFA"
+    ],
+    "nomorSurat": "500.9.1/2484 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2530",
+    "tanggal": "2026-04-28",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. BABAKAN MADANG",
+    "lokasi": "Kecamatan Babakan",
+    "petugas": [
+      "OEMMY R",
+      "ALVI NF",
+      "RAKA AULIA PUTRA P"
+    ],
+    "nomorSurat": "500.9.1/2530 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-SARPRAS-2531",
+    "tanggal": "2026-04-28",
+    "seksi": "sarpras-industri",
+    "jenisSurat": "surat-tugas",
+    "perihal": "KOORDINASI TERKAIT KEGIATAN BIMTEK PENERAPAN PERUSAHAAN INDUSTRI HIJAU DAN LAYAK ANAK KE KEC. CIJERUK",
+    "lokasi": "Kecamatan Cijeruk",
+    "petugas": [
+      "HERI H",
+      "MUFA",
+      "FARAS"
+    ],
+    "nomorSurat": "500.9.1/2531 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.622Z"
+  },
+  {
+    "id": "imported-PSDI-250",
+    "tanggal": "2026-01-13",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Cibungbulang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/250 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-251",
+    "tanggal": "2026-01-13",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Sukaraja",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/251 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-252",
+    "tanggal": "2026-01-13",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Nanggung",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "INAN",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/252 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-285",
+    "tanggal": "2026-01-13",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Rumpin",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "INAN",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/285 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-286",
+    "tanggal": "2026-01-13",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Tenjolaya",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/286 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-347",
+    "tanggal": "2026-01-19",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Cigudeg",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/347 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-348",
+    "tanggal": "2026-01-19",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Pamijahan",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/348 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-385",
+    "tanggal": "2026-01-20",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Sukajaya",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "TITIEK I",
+      "INAN",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/385 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-414",
+    "tanggal": "2026-01-21",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Kemang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "INAN",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/414 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-415",
+    "tanggal": "2026-01-21",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Jasinga",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "NELLY N",
+      "TITIEK I",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/415 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-458",
+    "tanggal": "2026-01-22",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Ciomas",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/458 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-459",
+    "tanggal": "2026-01-22",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Gunungsindur",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "NELLY N",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/459 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-500",
+    "tanggal": "2026-01-23",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Tenjo",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "SHOFFAN R",
+      "ADRIAN H",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/500 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-521",
+    "tanggal": "2026-01-26",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Tajurhalang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/521 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-522",
+    "tanggal": "2026-01-26",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Dramaga",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "NELLY N",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/522 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-570",
+    "tanggal": "2026-01-27",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Parung Panjang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "INAN",
+      "ADRIAN H",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/570 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-589",
+    "tanggal": "2026-01-28",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Leuwisadeng",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "NELLY N",
+      "TITIEK I",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/589 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-590",
+    "tanggal": "2026-01-28",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Rancabungur",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "INAN",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/590 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-624",
+    "tanggal": "2026-01-29",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Ciseeng",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/624 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-625",
+    "tanggal": "2026-01-29",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Parung",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "NELLY N",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/625 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-704",
+    "tanggal": "2026-02-02",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Tenjo",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "ADRIAN H",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/704 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-705",
+    "tanggal": "2026-02-02",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Ciampea",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "INAN",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/705 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-730",
+    "tanggal": "2026-02-03",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Tajurhalang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "INAN",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/730 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-769",
+    "tanggal": "2026-02-04",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Ciseeng",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/769 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-835",
+    "tanggal": "2026-02-06",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Penelusuran Potensi Sentra IKM Unggulan Kecamatan pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Kebijakan Percepatan Pengembangan, Penyebaran dan Perwilayahan Industri di Kecamatan Sukamakmur",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "NELLY N",
+      "TITIEK I",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/835 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-905",
+    "tanggal": "2026-02-10",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Jonggol",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "NELLY N",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/905 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-906",
+    "tanggal": "2026-02-10",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Caringin",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/906 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-907",
+    "tanggal": "2026-02-10",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Sukamakmur",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "SHOFFAN R"
+    ],
+    "nomorSurat": "500.9.1/907 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-937",
+    "tanggal": "2026-02-11",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Tanjungsari",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "NELLY N",
+      "TITIEK I",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/937 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-938",
+    "tanggal": "2026-02-11",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Babakan Madang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "INAN",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/938 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-980",
+    "tanggal": "2026-02-12",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Bojonggede",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "TITIEK I",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/980 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-981",
+    "tanggal": "2026-02-12",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Cigombong",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "INAN",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/981 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1062",
+    "tanggal": "2026-02-18",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Tamansari",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "NELLY N",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1062 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1063",
+    "tanggal": "2026-02-18",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Gunung Putri",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1063 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1092",
+    "tanggal": "2026-02-19",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Caringin",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "NELLY N",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1092 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1093",
+    "tanggal": "2026-02-19",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Cileungsi",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "TITIEK I",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1093 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1160",
+    "tanggal": "2026-02-23",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Citeureup",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1160 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1178",
+    "tanggal": "2026-02-23",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Cibungbulang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1178 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1196",
+    "tanggal": "2026-02-24",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Ciawi",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "INAN",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1196 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1230",
+    "tanggal": "2026-02-25",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Ciomas",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "NELLY N",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1230 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1231",
+    "tanggal": "2026-02-25",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Klapanunggal",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1231 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1267",
+    "tanggal": "2026-02-26",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Megamendung",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1267 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1268",
+    "tanggal": "2026-02-26",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Tajurhalang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1268 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1340",
+    "tanggal": "2026-03-02",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Ciseeng",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1340 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1341",
+    "tanggal": "2026-03-02",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Tamansari",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1341 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1377",
+    "tanggal": "2026-03-03",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Ciampea",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1377 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1407",
+    "tanggal": "2026-03-04",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Gunungsindur",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1407 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1408",
+    "tanggal": "2026-03-04",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Rancabungur",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1408 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1447",
+    "tanggal": "2026-03-05",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Gunung Putri",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "INAN",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1447 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1448",
+    "tanggal": "2026-03-05",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Parung",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "TITIEK I",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1448 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1510",
+    "tanggal": "2026-03-09",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Tenjolaya",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1510 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1511",
+    "tanggal": "2026-03-09",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Sukaraja",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1511 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1591",
+    "tanggal": "2026-03-11",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Cileungsi",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "INAN",
+      "ADRIAN H",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1591 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1624",
+    "tanggal": "2026-03-12",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Cisarua",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/1624 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-1625",
+    "tanggal": "2026-03-12",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Kemang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/1625 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2080",
+    "tanggal": "2026-04-08",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Cariu",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/2080 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2081",
+    "tanggal": "2026-04-08",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Gunung Putri",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2081 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2082",
+    "tanggal": "2026-04-08",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Leuwisadeng",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/2082 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2083",
+    "tanggal": "2026-04-08",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Cijeruk",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2083 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2115",
+    "tanggal": "2026-04-09",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Jasinga",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/2115 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2168",
+    "tanggal": "2026-04-13",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Monitoring dan Inventarisasi Kondisi Mesin Alas Kaki pada Sub Kegiatan Koordinasi, Sinkronisasi dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Eks UPT Alas Kaki Cibalagung Kelurahan Pasir Jaya Kota Bogor",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "TITIEK I",
+      "ADRIAN H",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2168 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2193",
+    "tanggal": "2026-04-14",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Sukajaya",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "INAN",
+      "SHOFFAN R",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2193 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2233",
+    "tanggal": "2026-04-15",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Dramaga",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2233 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2234",
+    "tanggal": "2026-04-15",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Rumpin",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/2234 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2331",
+    "tanggal": "2026-04-20",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Tenjo",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "INAN",
+      "SHOFFAN R",
+      "ADRIAN H HERU S"
+    ],
+    "nomorSurat": "500.9.1/2331 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2332",
+    "tanggal": "2026-04-20",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Pamijahan",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "SHOFFAN R",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/2332 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2333",
+    "tanggal": "2026-04-20",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Parung",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2333 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2364",
+    "tanggal": "2026-04-21",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Cigudeg",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "INAN",
+      "ADRIAN H",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2364 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2396",
+    "tanggal": "2026-04-22",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Megamendung",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2396 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2471",
+    "tanggal": "2026-04-27",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Sukamakmur",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "INAN",
+      "ADRIAN H",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2471 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2472",
+    "tanggal": "2026-04-27",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Babakan Madang",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "TITIEK I",
+      "ADRIAN H"
+    ],
+    "nomorSurat": "500.9.1/2472 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2473",
+    "tanggal": "2026-04-27",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Cigombong",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "INAN",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2473 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2528",
+    "tanggal": "2026-04-28",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Caringin",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "DESSY Z",
+      "TITIEK I",
+      "INAN"
+    ],
+    "nomorSurat": "500.9.1/2528 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-PSDI-2529",
+    "tanggal": "2026-04-28",
+    "seksi": "psdi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "Melakukan Koordinasi dan Inventarisasi Peserta Kegiatan Bimbingan Teknis Good Manufacturing Practice (GMP), Keripik dan Olahan Daging pada Sub Kegiatan Koordinasi, Sinkronisasi, dan Pelaksanaan Pemberdayaan Industri dan Peran Serta Masyarakat di Kecamatan Bojonggede",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "NELLY N",
+      "ADRIAN H",
+      "HERU S"
+    ],
+    "nomorSurat": "500.9.1/2529 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.625Z"
+  },
+  {
+    "id": "imported-KPPI-4",
+    "tanggal": "2026-01-02",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN MEGAMENDUNG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "SUHATI",
+      "IYAS H"
+    ],
+    "nomorSurat": "500.9.1/4 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-3",
+    "tanggal": "2026-01-02",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN BABAKAN MADANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "LULU M",
+      "M IRSAN P",
+      "PAUINA N"
+    ],
+    "nomorSurat": "500.9.1/3 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-5",
+    "tanggal": "2026-01-02",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CISARUA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "M IRSAN P",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/5 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-6",
+    "tanggal": "2026-01-02",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN PARUNG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "SUHATI",
+      "LULU M",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/6 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-31",
+    "tanggal": "2026-01-05",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN PARUNG PANJANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "SUHATI",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/31 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-32",
+    "tanggal": "2026-01-05",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIGUDEG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "LULU M",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/32 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-63",
+    "tanggal": "2026-01-06",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIAMPEA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "LULU M",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/63 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-62",
+    "tanggal": "2026-01-06",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN LEUWILIANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "SUHATI",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/62 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-131",
+    "tanggal": "2026-01-08",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN TENJO",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "LULU M",
+      "M. IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/131 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-132",
+    "tanggal": "2026-01-08",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN JONGGOL",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "SUHATI",
+      "PAULINA N. F",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/132 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-133",
+    "tanggal": "2026-01-08",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CARINGIN",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "LULU M",
+      "M.IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/133 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-134",
+    "tanggal": "2026-01-08",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIBUNGBULANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "SUHATI",
+      "PAULINA N. F",
+      "NADIA R.K.W"
+    ],
+    "nomorSurat": "500.9.1/134 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-173",
+    "tanggal": "2026-01-09",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CISARUA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/173 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-174",
+    "tanggal": "2026-01-09",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN JASINGA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "SUHATI",
+      "LULU M",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/174 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-213",
+    "tanggal": "2026-01-12",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN TAJURHALANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "LULU M",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/213 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-214",
+    "tanggal": "2026-01-12",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN  CIGOMBONG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "SUHATI",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/214 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-248",
+    "tanggal": "2026-01-13",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CISEENG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/248 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-249",
+    "tanggal": "2026-01-13",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN KONSULTASI KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KE  KEMENTRIAN PERINDUSTRIAN, KETAHANAN PERWILAYAHAN DAN AKSES INDUSTRI (KPAII)",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "RONNY I",
+      "SUHATI",
+      "IYAS H"
+    ],
+    "nomorSurat": "500.9.1/249 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-279",
+    "tanggal": "2026-01-13",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN JONGGOL",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "M IRSAN P",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/279 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-280",
+    "tanggal": "2026-01-13",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CITEUREUP",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "SUHATI",
+      "LULU M"
+    ],
+    "nomorSurat": "500.9.1/280 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-291",
+    "tanggal": "2026-01-13",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN TANJUNGSARI",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "SUHATI",
+      "LULU M",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/291 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-292",
+    "tanggal": "2026-01-13",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN TENJOLAYA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/292 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-343",
+    "tanggal": "2026-01-19",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIAMPEA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "LULU M",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/343 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-344",
+    "tanggal": "2026-01-19",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN KEMANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "SUHATI",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/344 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-388",
+    "tanggal": "2026-01-20",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIOMAS",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "LULU M",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/388 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-389",
+    "tanggal": "2026-01-20",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN MEGAMENDUNG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "SUHATI",
+      "IYAS H",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/389 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-416",
+    "tanggal": "2026-01-21",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CISARUA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "SUHATI",
+      "LULU M",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/416 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-417",
+    "tanggal": "2026-01-21",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN KONSULTASI KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KE PT.TRANSFORMASI SINERGI BERSAMA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "M IRSAN P",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/417 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-456",
+    "tanggal": "2026-01-22",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN LEUWILIANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "LULU M",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/456 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-457",
+    "tanggal": "2026-01-22",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN PARUNG PANJANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "SUHATI",
+      "IYAS H",
+      "M IRSAN P",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/457 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-490",
+    "tanggal": "2026-01-23",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIGUDEG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "SUHATI",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/490 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-491",
+    "tanggal": "2026-01-23",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIAMPEA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "LULU M",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/491 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-523",
+    "tanggal": "2026-01-26",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CARINGIN",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "M IRSAN P",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/523 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-524",
+    "tanggal": "2026-01-26",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIBUNGBULANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "SUHATI",
+      "IYAS H"
+    ],
+    "nomorSurat": "500.9.1/524 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-568",
+    "tanggal": "2026-01-27",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN JONGGOL",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "RONNY I",
+      "SUHATI"
+    ],
+    "nomorSurat": "500.9.1/568 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-569",
+    "tanggal": "2026-01-27",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN JASINGA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "SUHATI",
+      "M IRSAN P",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/569 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-591",
+    "tanggal": "2026-01-28",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN TAJURHALANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "PAULINA N",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/591 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-592",
+    "tanggal": "2026-01-28",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIAMPEA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "SUHATI",
+      "LULU M",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/592 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-626",
+    "tanggal": "2026-01-29",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIOMAS",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "SUHATI",
+      "IYAS H",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/626 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-627",
+    "tanggal": "2026-01-29",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN BABAKAN MADANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "LULU M",
+      "M IRSAN P",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/627 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-709",
+    "tanggal": "2026-02-02",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN GUNUNG SINDUR",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "LULU M",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/709 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-844",
+    "tanggal": "2026-02-06",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN JONGGOL",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "IYAS H",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/844 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-922",
+    "tanggal": "2026-02-10",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CITEUREUP",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/922 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-939",
+    "tanggal": "2026-02-11",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIAMPEA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "LULU M",
+      "M IRSAN P",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/939 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-979",
+    "tanggal": "2026-02-12",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN SUKARAJA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/979 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1060",
+    "tanggal": "2026-02-18",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN TAJURHALANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/1060 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1061",
+    "tanggal": "2026-02-18",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN LEUWILIANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "LULU M",
+      "M IRSAN P",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/1061 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1090",
+    "tanggal": "2026-02-19",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN MEGAMENDUNG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/1090 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1091",
+    "tanggal": "2026-02-19",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIAWI",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "JULAIHA D",
+      "LULU M",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/1091 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1125",
+    "tanggal": "2026-02-20",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN PARUNG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "LULU M",
+      "M IRSAN P",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/1125 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1161",
+    "tanggal": "2026-02-23",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN BOJONG GEDE",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/1161 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1197",
+    "tanggal": "2026-02-24",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN TAJUR HALANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "LULU M",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/1197 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1233",
+    "tanggal": "2026-02-25",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIOMAS",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "M IRSAN P",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/1233 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1265",
+    "tanggal": "2026-02-26",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN RUMPIN",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "M IRSAN P",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/1265 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1266",
+    "tanggal": "2026-02-26",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN  BABAKAN MADANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "LULU M",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/1266 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1378",
+    "tanggal": "2026-03-03",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN KEMANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "LULU M",
+      "M IRSAN P"
+    ],
+    "nomorSurat": "500.9.1/1378 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1405",
+    "tanggal": "2026-03-04",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CIBUNGBULANG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "LULU M",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/1405 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1406",
+    "tanggal": "2026-03-04",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CARINGIN",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "M IRSAN P",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/1406 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1475",
+    "tanggal": "2026-03-06",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN SUKAMAKMUR",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "LULU M",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/1475 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1476",
+    "tanggal": "2026-03-06",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN CISEENG",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "M IRSAN P",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/1476 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-1512",
+    "tanggal": "2026-03-09",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN PERSIAPAN PESERTA KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KECAMATAN JASINGA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "NADIA KW"
+    ],
+    "nomorSurat": "500.9.1/1512 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-717",
+    "tanggal": "2026-02-02",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "MELAKSANAKAN TUGAS DALAM RANGKA KOORDINASI DAN KONSULTASI KEGIATAN BIMTEK TATA CARA PENGISIAN PERMOHONAN VERIFIKASI TEKNIS KE  KEMENTRIAN PERINDUSTRIAN, KETAHANAN PERWILAYAHAN DAN AKSES INDUSTRI (KPAII)",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY I",
+      "IYAS H",
+      "M IRSAN",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/717 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-2116",
+    "tanggal": "2026-04-09",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "DALAM RANGKA KUNJUNGAN Ke PT.CAHAYA DINAMIKA PERSADA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "RONNY",
+      "IYAS",
+      "OEMMY"
+    ],
+    "nomorSurat": "500.9.1/2116 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  },
+  {
+    "id": "imported-KPPI-2232",
+    "tanggal": "2026-04-15",
+    "seksi": "kppi",
+    "jenisSurat": "surat-tugas",
+    "perihal": "DALAM RANGKA PENGAWASAN RUTIN KE PT.ATHENA ROYAL KOSMETIKA",
+    "lokasi": "Kabupaten Bogor",
+    "petugas": [
+      "IYAS H",
+      "LULU M",
+      "M IRSAN P",
+      "PAULINA N"
+    ],
+    "nomorSurat": "500.9.1/2232 - PERINDUSTRIAN",
+    "createdAt": "2026-04-28T08:53:32.627Z"
+  }
+]

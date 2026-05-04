@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  
+  /* Map CSS variables to Tailwind theme utilities */
+  --color-main: var(--text-main);
+  --color-muted: var(--text-muted);
+  --color-bg-main: var(--bg-main);
+  --color-bg-card: var(--bg-card);
+  --color-bg-muted: var(--bg-muted);
+  --color-border-color: var(--border-color);
+}
+
+:root {
+  --bg-main: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-muted: #f1f5f9;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0; /* Lighter border for light mode */
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(0, 0, 0, 0.05);
+}
+
+/* Explicitly set for dark class */
+.dark {
+  --bg-main: #020617;
+  --bg-card: #0f172a;
+  --bg-muted: #1e293b;
+  --text-main: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --border-color: #334155;
+  --glass-bg: rgba(15, 23, 42, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.08);
+}
+
+/* Ensure body respects variables */
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Base Utility Overrides */
+@utility glass-topbar {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.card-base {
+  @apply bg-bg-card border border-border-color rounded-2xl transition-all shadow-sm;
+}
+
+.glass-topbar {
+  @apply bg-bg-card/80 backdrop-blur-md border-b border-border-color;
+}
+
+.input-base {
+  @apply bg-bg-muted border border-border-color rounded-xl px-4 text-xs font-bold text-main focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all;
+}
+
+@utility btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  @apply px-4 py-2 rounded-lg font-semibold transition-all hover:bg-primary-dark active:scale-95 shadow-sm;
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Background Effects */
+.noise-layer {
+  background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyBAMAAAD9tt+OAAAAGFBMVEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADe89vYAAAAB3RSTlMAVvX18/XzH32xAAAAQUlEQVQ4y2NgQAX8DIyMTIwMDIwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwMDEwNCAAA2uALH7vTcyQAAAABJRU5ErkJggg==");
+  background-repeat: repeat;
+  pointer-events: none;
+}
+
+.noise-layer {
+  opacity: 0.15; /* Debug Mode: High opacity */
+  mix-blend-mode: multiply;
+}
+
+.dark .noise-layer {
+  opacity: 0.2; /* Debug Mode for dark */
+  mix-blend-mode: overlay;
+}
+
+.mesh-gradient {
+  background: 
+    radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.2) 0px, transparent 60%),
+    radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.2) 0px, transparent 60%),
+    radial-gradient(at 100% 100%, rgba(37, 99, 235, 0.2) 0px, transparent 60%),
+    radial-gradient(at 0% 100%, rgba(139, 92, 246, 0.2) 0px, transparent 60%);
+}
+
+.dark .mesh-gradient {
+  background: 
+    radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.3) 0px, transparent 60%),
+    radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.3) 0px, transparent 60%),
+    radial-gradient(at 100% 100%, rgba(37, 99, 235, 0.3) 0px, transparent 60%),
+    radial-gradient(at 0% 100%, rgba(139, 92, 246, 0.3) 0px, transparent 60%);
+}
+
+.dot-grid {
+  background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px);
+  background-size: 48px 48px;
+}
+
+.dark .dot-grid {
+  background-image: radial-gradient(#334155 1.5px, transparent 1.5px);
+}

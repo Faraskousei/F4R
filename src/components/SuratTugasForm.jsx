@@ -18,16 +18,28 @@ const INDO_MONTHS = [
 export default function SuratTugasForm() {
   const { addLog, user } = useSuratStore();
   const [nomorSurat, setNomorSurat] = useState('500.9.1/');
-  const [kegiatan, setKegiatan] = useState('Koordinasi Terkait Pelaksanaan Kegiatan Bimtek Penerapan Industri Hijau');
-  const [subKegiatan, setSubKegiatan] = useState('Koordinasi, Sinkronisasi dan Pelaksanaan Pembangunan Sarana dan Prasarana Industri');
-  const [tanggalKegiatan, setTanggalKegiatan] = useState('2026-04-28');
-  const [kecamatan, setKecamatan] = useState('Babakan Madang');
-  const [tanggalSurat, setTanggalSurat] = useState('2026-04-28');
+  const [kegiatan, setKegiatan] = useState('');
+  const [subKegiatan, setSubKegiatan] = useState('');
+  const [tanggalKegiatan, setTanggalKegiatan] = useState(new Date().toISOString().split('T')[0]);
+  const [kecamatan, setKecamatan] = useState('');
+  const [tanggalSurat, setTanggalSurat] = useState(new Date().toISOString().split('T')[0]);
   const [nama1, setNama1] = useState('');
   const [nama2, setNama2] = useState('');
   const [nama3, setNama3] = useState('');
   
   const [isGenerating, setIsGenerating] = useState(false);
+
+  // Set default values based on user section
+  React.useEffect(() => {
+    if (user?.seksi === 'kppi') {
+      setKegiatan('Koordinasi dan Persiapan Peserta Kegiatan Bimtek Tata Cara Verifikasi Teknis');
+      setSubKegiatan('Fasilitasi verifikasi pemenuhan persyaratan/standar kegiatan usaha sektor perindustrian dalam rangka penerbitan perizinan berusaha berbasis risiko melalui Sistem Informasi Industri Nasional (SIINas) yang terintegrasi dengan Sistem Online Single Submission Risk Base Approach (OSS RBA)');
+    } else {
+      setKegiatan('Koordinasi Terkait Pelaksanaan Kegiatan Bimtek Penerapan Industri Hijau');
+      setSubKegiatan('Koordinasi, Sinkronisasi dan Pelaksanaan Pembangunan Sarana dan Prasarana Industri');
+    }
+  }, [user]);
+
 
   const aliasOptions = [
     { value: '', label: '-- Pilih --' },
